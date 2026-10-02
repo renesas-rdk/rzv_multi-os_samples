@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<azone>
+    <rzone name="R9A09G057H44GBG.rzone"/>
+    <partition>
+        <peripheral name="RIIC8.CM33_0" group="RIIC" security="s"/>
+        <peripheral name="GTM0.CM33_0" group="GTM" security="s"/>
+        <peripheral name="ICU.CM33_0">
+            <slot name="IRQ17.CM33_0" secure="true"/>
+            <slot name="IRQ222.CM33_0" secure="true"/>
+            <slot name="IRQ223.CM33_0" secure="true"/>
+            <slot name="IRQ224.CM33_0" secure="true"/>
+            <slot name="IRQ225.CM33_0" secure="true"/>
+            <slot name="IRQ226.CM33_0" secure="true"/>
+            <slot name="IRQ227.CM33_0" secure="true"/>
+            <slot name="IRQ293.CM33_0" secure="true"/>
+            <slot name="IRQ353.CM33_0" secure="true"/>
+            <slot name="IRQ354.CM33_0" secure="true"/>
+        </peripheral>
+    </partition>
+</azone>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<azone>
+    <rzone name="R9A09G057H44GBG.rzone"/>
+    <partition>
+        <peripheral name="RIIC8.CM33_0" group="RIIC" security="s"/>
+        <peripheral name="GTM0.CM33_0" group="GTM" security="s"/>
+        <peripheral name="ICU.CM33_0">
+            <slot name="IRQ17.CM33_0" secure="true"/>
+            <slot name="IRQ222.CM33_0" secure="true"/>
+            <slot name="IRQ223.CM33_0" secure="true"/>
+            <slot name="IRQ224.CM33_0" secure="true"/>
+            <slot name="IRQ225.CM33_0" secure="true"/>
+            <slot name="IRQ226.CM33_0" secure="true"/>
+            <slot name="IRQ227.CM33_0" secure="true"/>
+            <slot name="IRQ293.CM33_0" secure="true"/>
+            <slot name="IRQ353.CM33_0" secure="true"/>
+            <slot name="IRQ354.CM33_0" secure="true"/>
+        </peripheral>
+        <peripheral name="GTM5.CR8_1" group="GTM" security=""/>
+        <peripheral name="ICU.CR8_1">
+            <slot name="IRQ22.CR8_1" secure="true"/>
+            <slot name="IRQ315.CR8_1" secure="true"/>
+        </peripheral>
+    </partition>
+    <zones>
+        <zone name="CM33_0_S" Pname="CM33_0" security="s">
+            <assign group="RIIC" peripheral="RIIC8"/>
+            <assign group="GTM" peripheral="GTM0"/>
+            <assign peripheral="ICU.IRQ17"/>
+            <assign peripheral="ICU.IRQ222"/>
+            <assign peripheral="ICU.IRQ223"/>
+            <assign peripheral="ICU.IRQ224"/>
+            <assign peripheral="ICU.IRQ225"/>
+            <assign peripheral="ICU.IRQ226"/>
+            <assign peripheral="ICU.IRQ227"/>
+            <assign peripheral="ICU.IRQ293"/>
+            <assign peripheral="ICU.IRQ353"/>
+            <assign peripheral="ICU.IRQ354"/>
+        </zone>
+    </zones>
+</azone>

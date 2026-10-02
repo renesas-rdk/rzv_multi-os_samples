@@ -1,0 +1,24 @@
+
+https://github.com/eProsima/Micro-XRCE-DDS-Client 83f129a80770a09aac9e823896ecbf6a0eddf0fc
+https://github.com/ros2/unique_identifier_msgs 901599ee92c2ee949f42a5c5d821c92b3e515d69
+https://github.com/micro-ROS/rmw-microxrcedds e64d79f98423c4be77ac24bcb3f14be13144fe6e
+https://github.com/eProsima/micro-CDR ed4fd513a24a53b93d548d342cb7aa0a18716f04
+https://github.com/ros2/rmw 8cb94a87cf3f4049abe2d563af893517bf336930
+https://github.com/ros2/rcl_logging 727920c2592be6deb6983f0fe1b57cbc929cbb70
+https://github.com/ros2/rosidl 85fa592b698b0f665e3120f48fac0d35e2f7d8a4
+https://github.com/ros2/rosidl_dynamic_typesupport cb8c54d12c678daa70410bb0626ed8626f561e45
+https://github.com/ros2/rclc 45ef3de567588652c7f05017a91ea29921dd6862
+https://github.com/micro-ROS/micro_ros_utilities 9f35a036f5c87595c03673598be1615ded620f6d
+https://github.com/ros2/rcl_interfaces 7aa3caf43377ea6ad615bc1040832e2c7566bfbe
+https://github.com/ros2/example_interfaces 4ed406d1277df78be01a31005306d69e7592a993
+https://github.com/ros2/ros2_tracing 615d3dc1ea9ce39784f36ab8bce3b362cd530a07
+https://github.com/micro-ROS/rcutils abc0d0f9d062703fe8d1b49d7d7cca795e97fdce
+https://github.com/ros2/rosidl_core c6eb22b0e77cf57b19e9c6ffd114a00749404215
+https://github.com/micro-ROS/rosidl_typesupport 352f208e29f33d7a5e78f4aec38ac0056d9ff23e
+https://github.com/ros2/rosidl_defaults 9749b5919add7e5960cd931ec547d45f06bd0025
+https://github.com/ros2/rmw_implementation 835ff87c676cd65634edd3ad7ba88c8d8a0452e7
+https://github.com/micro-ROS/micro_ros_msgs b1ef85201e5545d3e07b73f4628bb15836062573
+https://github.com/micro-ROS/rcl 5fb4e39648ab214a76bc306411f7df93a0b6b3b2
+https://github.com/ros2/test_interface_files 1c92e082fe14f90b772d308d113e510ad2c79fb9
+https://github.com/micro-ROS/rosidl_typesupport_microxrcedds 9672e11175e616bc3fb7449288d0868ab36419bf
+https://github.com/ros2/common_interfaces a941f14bb318d8d904505ed935ccbb97f24a70a4
