@@ -1,0 +1,10 @@
+* text=auto
+*.c    text eol=lf
+*.h    text eol=lf
+*.ld   text eol=lf
+.cproject  text eol=crlf
+.project   text eol=crlf
+*.launch   text eol=crlf
+*.jlink    text eol=crlf
+*.xml      text eol=crlf
+*.prefs    text eol=crlf
