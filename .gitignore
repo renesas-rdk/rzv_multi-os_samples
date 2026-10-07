@@ -1,0 +1,6 @@
+# e2 studio / FSP generated (any project folder)
+*/.clangd
+*/Debug/
+*/rz/
+*/rz_cfg/
+*/rz_gen/
