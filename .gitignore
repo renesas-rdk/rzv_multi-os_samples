@@ -3,4 +3,5 @@
 */Debug/
 */rz/
 */rz_cfg/
-*/rz_gen/
+*/rz_gen/*
+*/.settings/language.settings.xml
