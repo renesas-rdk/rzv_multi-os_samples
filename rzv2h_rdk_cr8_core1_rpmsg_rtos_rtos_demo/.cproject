@@ -4,7 +4,7 @@
 		<cconfiguration id="com.renesas.cdt.managedbuild.gcc.rz.configuration.debug.update.2035575949">
 			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.renesas.cdt.managedbuild.gcc.rz.configuration.debug.update.2035575949" moduleId="org.eclipse.cdt.core.settings" name="Debug">
 				<macros>
-					<stringMacro name="SmartBundle" type="VALUE_PATH_FILE" value="${workspace_loc:/rzv2h_rdk_cm33_rpmsg_rtos_rtos_demo}/${ConfigName}/rzv2h_rdk_cm33_rpmsg_rtos_rtos_demo.sbd"/>
+					<stringMacro name="SmartBundle" type="VALUE_PATH_FILE" value="${workspace_loc:/rzv2h_rdk_cr8_core0_rpmsg_rtos_rtos_demo}/${ConfigName}/rzv2h_rdk_cr8_core0_rpmsg_rtos_rtos_demo.sbd"/>
 				</macros>
 				<externalSettings/>
 				<extensions>

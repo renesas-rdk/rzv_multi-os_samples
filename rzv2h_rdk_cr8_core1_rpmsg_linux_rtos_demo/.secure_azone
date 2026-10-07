@@ -16,6 +16,11 @@
             <slot name="IRQ353.CM33_0" secure="true"/>
             <slot name="IRQ354.CM33_0" secure="true"/>
         </peripheral>
+        <peripheral name="GTM4.CR8_0" group="GTM" security=""/>
+        <peripheral name="ICU.CR8_0">
+            <slot name="IRQ21.CR8_0" secure="true"/>
+            <slot name="IRQ314.CR8_0" secure="true"/>
+        </peripheral>
         <peripheral name="GTM5.CR8_1" group="GTM" security=""/>
         <peripheral name="ICU.CR8_1">
             <slot name="IRQ22.CR8_1" secure="true"/>
@@ -36,6 +41,11 @@
             <assign peripheral="ICU.IRQ293"/>
             <assign peripheral="ICU.IRQ353"/>
             <assign peripheral="ICU.IRQ354"/>
+        </zone>
+        <zone name="CR8_0_S" Pname="CR8_0" security="s">
+            <assign group="GTM" peripheral="GTM4"/>
+            <assign peripheral="ICU.IRQ21"/>
+            <assign peripheral="ICU.IRQ314"/>
         </zone>
     </zones>
 </azone>
